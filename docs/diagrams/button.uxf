@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>370</x>
+      <y>220</y>
+      <w>480</w>
+      <h>280</h>
+    </coordinates>
+    <panel_attributes>sf::Button
+--
+- _button: sf::RectangleShape
+- _text: sf::Text
+- _hover_color: sf::Color
+- _default_color: sf::Color
+--
+- draw(sf::RenderTarget&amp; target, sf::RenderStates states): void
++ detectHover(const float pos_x = -1, const float pos_y = -1): void
++ setPosition(sf::Vector2f pos): void
++ setBackgroundColor(const sf::Color&amp; color): void
++ setHoverColor(color: sf::Color&amp;): void
++ setTextColor(color: sf::Color&amp;): void
++ setString(string: std::string&amp;): void
++ getString(): std::string
++ getPosition(): sf:Vector2f
++ getBackgroundColor(): sf::Color&amp;
++ getGlobalBounds(): sf::FloatRect</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

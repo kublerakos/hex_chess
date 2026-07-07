@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>330</x>
+      <y>150</y>
+      <w>550</w>
+      <h>340</h>
+    </coordinates>
+    <panel_attributes>AI::TranspositionTable
+{innerclass
+&lt;&lt;Enum&gt;&gt;
+EvalType
+innerclass}
+{innerclass
+Entry
+--
++ key: unsigned long long
++ value: int
++ move: Model::Move
++ depth: int
++ evalType: EvalType
+innerclass}
+--
+- board: Model::Board
+- tableSize: int
+- entries: std::vector&lt;Entry&gt;
+--
+- getIndex(): int
++ getMove(): Model::Move
++ getEval(): int
++ clear(): void
++ store(value: int, move: Model::Move, depth: int, evalType: EvalType): void
++ getEval(depth: int, alpha: int, beta: int): int</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

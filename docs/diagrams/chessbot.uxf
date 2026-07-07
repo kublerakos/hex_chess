@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>390</x>
+      <y>130</y>
+      <w>440</w>
+      <h>300</h>
+    </coordinates>
+    <panel_attributes>AI::Chessbot
+--
+- board: Model::Board
+- moveGen: Model::MoveGenerator
+- bestMoveInIter: Model::Move
+- bestMove: Model::Move
+- bestEvalInIter: int
+- bestEval: int
+- botColor: Model::Color
+- tt: AI::TranspositionTable
+- abortSearch: bool
+--
+- getPieceValue(index: int): int
+- orderedMoves(captureOnly): std::vector&lt;Model::Move&gt;
+- evaluate(): int
+- search(depth: int, initDepth: int, alpha: int, beta: int): int
+- quiescenceSearch(alpha: int, beta: int): int
++ setColor(color: Model::Color): void
++ makeBestMove(): Model::Move
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>410</x>
+      <y>190</y>
+      <w>510</w>
+      <h>360</h>
+    </coordinates>
+    <panel_attributes>Model::MoveGenerator
+--
+- board: Model::Board
+- moves: std::vector&lt;Model::Move&gt;
+- pinned: std::vector&lt;bool&gt;
+- attacked: std::vector&lt;bool&gt;
+- pinnedMoveDir: std::vector&lt;Util::Coordinate&gt;
+- blockSquares: std::vector&lt;Util::Coordinate&gt;
+- inCheck: bool
+- inDoubleCheck: bool
+- myKingIndex: int
+- myColor: Model::Color
+- enemyColor: Model::Color
+--
+- init(): void
++ isGameOver(): bool
++ isGivenPiece(coord: Util::Coordinate&amp;, type: Model::PieceType): bool
++ winnerColor(): std::optional&lt;Model::Color&gt;
++ getMoves(): std::vector&lt;Model::Move&gt;&amp;
++ generateMoves(bool captureOnly): std::vector&lt;Model::Move&gt;&amp;
++ getForIndex(int index): std::vector&lt;Model::Move&gt;
++ generateAttacked(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

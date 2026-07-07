@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>350</x>
+      <y>200</y>
+      <w>480</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>Util::Zobrist
+--
+- random64Bit: std::mt19937_64
++ pieces: unsigned long long[91][8][2]
++ ep: unsigned long long[12]
++ side: unsigned long long
+--
+- readRandomNumbers(): std::vector&lt;unsigned long long&gt;
+- writeRandomNumbers(): void
++ init(): void
++ randumULL(): unsigned long long
++ calculateZobristKey(board: Model::Board): unsigned long long
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

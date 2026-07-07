@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>230</x>
+      <y>160</y>
+      <w>510</w>
+      <h>620</h>
+    </coordinates>
+    <panel_attributes>Model::Board
+(Minimized)
+--
+- board: std::vector&lt;int&gt;
+- piecePositions: std::set&lt;int&gt;
+- enPassantTarget: std::optional&lt;int&gt;
+- zobristHistory: std::vector&lt;zobristHistory&gt;
+- moveHistory: std::vector&lt;Move&gt;
+- takenPiecesHistory: std::vector&lt;std::optional&lt;int&gt;&gt;
+- enPassantTargetHistory: std::vector&lt;std::optional&lt;int&gt;&gt;
+- whiteKingIndex: int
+- blackKingIndex: int
+- whiteToMove: bool
+- gameIsDrawn: bool
+- rounds: int
+- movesUntilDraw: int
+- zobristKey: unsigned long long
+--
++ newGameEvent: event&lt;void&gt;
++ boardChangedAtEvent: event&lt;int&gt;
++ turnChangedEvent: event&lt;bool&gt;
++ roundChangedEvent: event&lt;int&gt;
++ boardInfoChangedEvent: event&lt;void&gt;
++ isPawnStartSquare(index: int, color: Color): bool
++ isPromotionSquare(index: int, color: Color): bool
++ makeMoveEventless(m: Model::Move&amp;): void
++ makeMove(m: Model::Move&amp;): void
++ unMakeMoveEventless(): std::optional&lt;Model::Move&gt;
++ unMakeMove(): std::optional&lt;Model::Move&gt;
++ moveToString(m: Model::Move&amp;): std::string
++ madeMoveToString(m: Model::Move&amp;): std::string
++ toString(): std::string
++ loadFromString(content: std::string&amp;): void
++ generateSaveFileNames(dir: std::string&amp;): std::vector&lt;std::string&gt;
++ newGame(): void
++ emptyBoard(): void
++ saveGame(saveName: std::string&amp;, dir: std::string&amp;): void
++ loadGame(loadName: std::string&amp;, dir: std::string&amp;): void
++ deleteGame(saveName: std::string&amp;, dir: std::string&amp;): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

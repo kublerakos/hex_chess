@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>320</x>
+      <y>140</y>
+      <w>440</w>
+      <h>560</h>
+    </coordinates>
+    <panel_attributes>View::Viewmodel
+(Minimized)
+--
+- ended: bool
+- enablePieceDragging: bool
+- mousePiece: sf::Sprite
+- newGameButton: sf::Button
+- saveGameButton: sf::Button
+- loadGameButton: sf::Button
+- quitGameButton: sf::Button
+- boardModel: Model::Board
+- moveGenerator: Model::MoveGenerator
+- board: std::vector&lt;sf::CircleShape&gt;
+- pieceLayer: std::vector&lt;sf::Sprite&gt;
+- coordinateSystem: std::vector&lt;sf::Text&gt;
+- playerColorButton: sf::Button
+- singleplayerButton: sf::Button
+- multiplayerButton: sf::Button
+- helpButton: sf::Button
+--
+- singleplayer(): void
+- multiplayer(): void
+- saveGame(): void
+- loadGame(): void
+- help(): void
+- generateSaveGames(): std::vector&lt;sf::Button&gt;
+- mirrorModelState(): void
+- mirrorModelCell(const int ind): void
+- mirrorCurrentPlayer(bool color): void
+- roundChangedHandler(int round): void
+- boardInfoChangedHandler(): void
+- updateLastMove(): void
+- highlightCheckedKing(): void
+- getClosestShapeIndex(x: int, y: int): std::optional&lt;int&gt;
++ mainMenu(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

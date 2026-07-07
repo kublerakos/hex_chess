@@ -1,0 +1,3 @@
+[submodule "sfml-src"]
+	path = sfml-src
+	url = ./sfml-src

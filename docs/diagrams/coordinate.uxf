@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>390</x>
+      <y>210</y>
+      <w>400</w>
+      <h>230</h>
+    </coordinates>
+    <panel_attributes>Util::Coordinate
+--
+- x: int
+- y: int
+- z: int
++ indexToCoordMap: std::map&lt;int, Util::Coordinate&gt;
++ coordToIndexMap: std::map&lt;Util::Coordinate, int&gt;
+--
++ isValid(): bool
++ toIndex(coord: Util::Coordinate): int
++ toCoord(index: int): Util::Coordinate
+--
+Implemented operation:
+'==', '!=', '&lt;', '+=', '+', '-=', '-'; Scalar multiplication</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
