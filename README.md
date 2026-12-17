@@ -1,4 +1,4 @@
-# Hexagonal Chess
+# Hexagonal Chess (2024)
 
 This project is an implementation of the [Glinski's Hexagonal Chess](https://greenchess.net/rules.php?v=glinski) game. The game can be played in singleplayer and hotseat multiplayer mode. Matches can be saved / loaded with an internal save system, and moves can be undone.
 
